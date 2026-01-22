@@ -1,0 +1,1 @@
+audio_play_sound(snd_killed,1,false,global.sound_gain);
